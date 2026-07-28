@@ -1,0 +1,8 @@
+//
+//  Development.xcconfig
+//  MyVenues
+//
+//  Created by Usman on 04/02/2026.
+//
+
+BASE_URL = restaurant-api.wolt.com
